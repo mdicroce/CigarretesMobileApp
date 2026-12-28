@@ -1,0 +1,556 @@
+{
+  "version": "2026-12-21",
+  "updatedAt": "2026-12-21T20:02:13.194Z",
+  "sources": {
+    "massalin": {
+      "url": "https://infokioscos.com.ar/precios-massalin",
+      "count": 29
+    },
+    "bat": {
+      "url": "https://infokioscos.com.ar/precios-bat",
+      "count": 31
+    }
+  },
+  "items": [
+    {
+      "id": "massalin-marlboro-blue-titanium-rcb-20",
+      "company": "Massalin",
+      "brand": "Marlboro",
+      "name": "Blue Titanium RCB 20",
+      "price": 7050,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-gold-titanium-super-slims-box-20",
+      "company": "Massalin",
+      "brand": "Marlboro",
+      "name": "Gold Titanium Super Slims Box 20",
+      "price": 7050,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-red-box-20-gold-original-rcb-20",
+      "company": "Massalin",
+      "brand": "Marlboro",
+      "name": "Red Box 20 / Gold Original RCB 20",
+      "price": 6500,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-red-comun",
+      "company": "Massalin",
+      "brand": "Marlboro",
+      "name": "Red Común",
+      "price": 6100,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-red-vista-purple-fusion-box-12",
+      "company": "Massalin",
+      "brand": "Marlboro",
+      "name": "Red / Vista Purple Fusion Box 12",
+      "price": 3880,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-vista-purple-fusion-xl-box-20",
+      "company": "Massalin",
+      "brand": "Marlboro",
+      "name": "Vista Purple Fusion XL Box 20",
+      "price": 6500,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-vista-coral-fusion-xl-box-20",
+      "company": "Massalin",
+      "brand": "Marlboro",
+      "name": "Vista Coral Fusion XL Box 20",
+      "price": 6500,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-vista-blue-xl-box-20",
+      "company": "Massalin",
+      "brand": "Marlboro",
+      "name": "Vista Blue XL Box 20",
+      "price": 6500,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-philip-morris-box-20",
+      "company": "Massalin",
+      "brand": "Philip Morris",
+      "name": "Box 20",
+      "price": 6000,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-philip-morris-comun",
+      "company": "Massalin",
+      "brand": "Philip Morris",
+      "name": "Común",
+      "price": 5600,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-philip-morris-box-12",
+      "company": "Massalin",
+      "brand": "Philip Morris",
+      "name": "Box 12",
+      "price": 3570,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-philip-morris-blue-spin-box-20",
+      "company": "Massalin",
+      "brand": "Philip Morris",
+      "name": "Blue Spin Box 20",
+      "price": 6000,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-philip-morris-blue-spin-box-12",
+      "company": "Massalin",
+      "brand": "Philip Morris",
+      "name": "Blue Spin Box 12",
+      "price": 3610,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-philip-morris-red-select-comun",
+      "company": "Massalin",
+      "brand": "Philip Morris",
+      "name": "Red Select Común",
+      "price": 2500,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-philip-morris-blue-select-comun",
+      "company": "Massalin",
+      "brand": "Philip Morris",
+      "name": "Blue Select Común",
+      "price": 2500,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-chesterfield-original-comun",
+      "company": "Massalin",
+      "brand": "Chesterfield",
+      "name": "Original Común",
+      "price": 5000,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-chesterfield-original-box-12",
+      "company": "Massalin",
+      "brand": "Chesterfield",
+      "name": "Original Box 12",
+      "price": 3220,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-chesterfield-purple-motion-2-box-20",
+      "company": "Massalin",
+      "brand": "Chesterfield",
+      "name": "Purple Motion 2 Box 20",
+      "price": 5400,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-chesterfield-blue-motion-box-20",
+      "company": "Massalin",
+      "brand": "Chesterfield",
+      "name": "Blue Motion Box 20",
+      "price": 5400,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-chesterfield-blue-motion-comun",
+      "company": "Massalin",
+      "brand": "Chesterfield",
+      "name": "Blue Motion Común",
+      "price": 5000,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-chesterfield-blue-motion-box-12",
+      "company": "Massalin",
+      "brand": "Chesterfield",
+      "name": "Blue Motion Box 12",
+      "price": 3220,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-harmony-dorado-negros-colorados-comun",
+      "company": "Massalin",
+      "brand": "Harmony",
+      "name": "Dorado Negros / Colorados Común",
+      "price": 5000,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-crafted-red-box-20",
+      "company": "Massalin",
+      "brand": "Marlboro Crafted",
+      "name": "Red Box 20",
+      "price": 4400,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-crafted-coral-box-20",
+      "company": "Massalin",
+      "brand": "Marlboro Crafted",
+      "name": "Coral Box 20",
+      "price": 4400,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-crafted-forward-box-20",
+      "company": "Massalin",
+      "brand": "Marlboro Crafted",
+      "name": "Forward Box 20",
+      "price": 4400,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-crafted-purple-box-20",
+      "company": "Massalin",
+      "brand": "Marlboro Crafted",
+      "name": "Purple Box 20",
+      "price": 4400,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-crafted-red-comun",
+      "company": "Massalin",
+      "brand": "Marlboro Crafted",
+      "name": "Red Común",
+      "price": 4000,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-crafted-blue-comun",
+      "company": "Massalin",
+      "brand": "Marlboro Crafted",
+      "name": "Blue Común",
+      "price": 4000,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "massalin-marlboro-crafted-forward-comun",
+      "company": "Massalin",
+      "brand": "Marlboro Crafted",
+      "name": "Forward Común",
+      "price": 4000,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-xl-eclipse-box-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Xl Eclipse Box 20",
+      "price": 6200,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-xl-double-plus-box-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Xl Double Plus Box 20",
+      "price": 6200,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-xl-purple-mix-box-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Xl Purple Mix Box 20",
+      "price": 6200,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-xl-red-mix-box-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Xl Red Mix Box 20",
+      "price": 6200,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-xl-convertible-box-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Xl Convertible Box 20*",
+      "price": 5650,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-box-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Box 20*",
+      "price": 5650,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-paris-box-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Paris Box 20",
+      "price": 6750,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-double-plus-box-12",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Double Plus Box 12",
+      "price": 3700,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-red-mix-box-12",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Red Mix Box 12",
+      "price": 3700,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-convertible-box-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Convertible Box 20",
+      "price": 5650,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-convertible-ks-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Convertible Ks 20",
+      "price": 5250,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-convertible-box-12",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Convertible Box 12",
+      "price": 3400,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-ks-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Ks 20",
+      "price": 5250,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-box-12",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Box 12",
+      "price": 3360,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-silver-ks-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Silver Ks 20",
+      "price": 5250,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-43-70-box-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "43/70 Box 20",
+      "price": 5250,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-origen-red-box-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Origen Red Box 20",
+      "price": 4050,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-origen-red-ks-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Origen Red Ks 20",
+      "price": 3650,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-origen-red-box-10",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Origen Red Box 10",
+      "price": 2000,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-origen-convertible-box-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Origen Convertible Box 20",
+      "price": 4050,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-origen-convertible-ks-20",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Origen Convertible Ks 20",
+      "price": 3650,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-lucky-strike-origen-convertible-box-10",
+      "company": "BAT",
+      "brand": "Lucky Strike",
+      "name": "Origen Convertible Box 10",
+      "price": 2200,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-luckies-red-ks-20",
+      "company": "BAT",
+      "brand": "Luckies",
+      "name": "Red Ks 20",
+      "price": 2250,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-rothmans-cigarritos-ks-20",
+      "company": "BAT",
+      "brand": "Rothmans",
+      "name": "Cigarritos Ks 20",
+      "price": 2650,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-camel-legend-box-20",
+      "company": "BAT",
+      "brand": "Camel",
+      "name": "Legend Box 20",
+      "price": 4050,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-camel-legend-ks-20",
+      "company": "BAT",
+      "brand": "Camel",
+      "name": "Legend Ks 20",
+      "price": 3650,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-camel-box-20",
+      "company": "BAT",
+      "brand": "Camel",
+      "name": "Box 20",
+      "price": 6200,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-camel-ks-20",
+      "company": "BAT",
+      "brand": "Camel",
+      "name": "Ks 20",
+      "price": 5800,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-camel-box-12",
+      "company": "BAT",
+      "brand": "Camel",
+      "name": "Box 12",
+      "price": 3700,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-camel-blue-box-20",
+      "company": "BAT",
+      "brand": "Camel",
+      "name": "Blue Box 20",
+      "price": 6200,
+      "imageUrl": null,
+      "isActive": true
+    },
+    {
+      "id": "bat-camel-circle-box-20",
+      "company": "BAT",
+      "brand": "Camel",
+      "name": "Circle Box 20",
+      "price": 6000,
+      "imageUrl": null,
+      "isActive": true
+    }
+  ]
+}
