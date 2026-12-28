@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-21",
-  "updatedAt": "2026-12-21T20:02:13.194Z",
+  "version": "2026-12-28",
+  "updatedAt": "2026-12-28T19:21:04.814Z",
   "sources": {
     "massalin": {
       "url": "https://infokioscos.com.ar/precios-massalin",
@@ -278,7 +278,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Xl Eclipse Box 20",
-      "price": 6200,
+      "price": 6500,
       "imageUrl": null,
       "isActive": true
     },
@@ -287,7 +287,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Xl Double Plus Box 20",
-      "price": 6200,
+      "price": 6500,
       "imageUrl": null,
       "isActive": true
     },
@@ -296,7 +296,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Xl Purple Mix Box 20",
-      "price": 6200,
+      "price": 6500,
       "imageUrl": null,
       "isActive": true
     },
@@ -305,7 +305,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Xl Red Mix Box 20",
-      "price": 6200,
+      "price": 6500,
       "imageUrl": null,
       "isActive": true
     },
@@ -314,7 +314,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Xl Convertible Box 20*",
-      "price": 5650,
+      "price": 6000,
       "imageUrl": null,
       "isActive": true
     },
@@ -323,7 +323,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Box 20*",
-      "price": 5650,
+      "price": 6000,
       "imageUrl": null,
       "isActive": true
     },
@@ -332,7 +332,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Paris Box 20",
-      "price": 6750,
+      "price": 7050,
       "imageUrl": null,
       "isActive": true
     },
@@ -341,7 +341,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Double Plus Box 12",
-      "price": 3700,
+      "price": 3880,
       "imageUrl": null,
       "isActive": true
     },
@@ -350,7 +350,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Red Mix Box 12",
-      "price": 3700,
+      "price": 3880,
       "imageUrl": null,
       "isActive": true
     },
@@ -359,7 +359,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Convertible Box 20",
-      "price": 5650,
+      "price": 6000,
       "imageUrl": null,
       "isActive": true
     },
@@ -368,7 +368,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Convertible Ks 20",
-      "price": 5250,
+      "price": 5600,
       "imageUrl": null,
       "isActive": true
     },
@@ -377,7 +377,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Convertible Box 12",
-      "price": 3400,
+      "price": 3610,
       "imageUrl": null,
       "isActive": true
     },
@@ -386,7 +386,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Ks 20",
-      "price": 5250,
+      "price": 5600,
       "imageUrl": null,
       "isActive": true
     },
@@ -395,7 +395,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Box 12",
-      "price": 3360,
+      "price": 3570,
       "imageUrl": null,
       "isActive": true
     },
@@ -404,7 +404,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Silver Ks 20",
-      "price": 5250,
+      "price": 5600,
       "imageUrl": null,
       "isActive": true
     },
@@ -413,7 +413,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "43/70 Box 20",
-      "price": 5250,
+      "price": 5600,
       "imageUrl": null,
       "isActive": true
     },
@@ -422,7 +422,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Origen Red Box 20",
-      "price": 4050,
+      "price": 4400,
       "imageUrl": null,
       "isActive": true
     },
@@ -431,7 +431,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Origen Red Ks 20",
-      "price": 3650,
+      "price": 4000,
       "imageUrl": null,
       "isActive": true
     },
@@ -440,7 +440,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Origen Red Box 10",
-      "price": 2000,
+      "price": 2210,
       "imageUrl": null,
       "isActive": true
     },
@@ -449,7 +449,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Origen Convertible Box 20",
-      "price": 4050,
+      "price": 4400,
       "imageUrl": null,
       "isActive": true
     },
@@ -458,7 +458,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Origen Convertible Ks 20",
-      "price": 3650,
+      "price": 4000,
       "imageUrl": null,
       "isActive": true
     },
@@ -467,7 +467,7 @@
       "company": "BAT",
       "brand": "Lucky Strike",
       "name": "Origen Convertible Box 10",
-      "price": 2200,
+      "price": 2410,
       "imageUrl": null,
       "isActive": true
     },
@@ -476,7 +476,7 @@
       "company": "BAT",
       "brand": "Luckies",
       "name": "Red Ks 20",
-      "price": 2250,
+      "price": 2500,
       "imageUrl": null,
       "isActive": true
     },
@@ -494,7 +494,7 @@
       "company": "BAT",
       "brand": "Camel",
       "name": "Legend Box 20",
-      "price": 4050,
+      "price": 4400,
       "imageUrl": null,
       "isActive": true
     },
@@ -503,7 +503,7 @@
       "company": "BAT",
       "brand": "Camel",
       "name": "Legend Ks 20",
-      "price": 3650,
+      "price": 4000,
       "imageUrl": null,
       "isActive": true
     },
@@ -512,7 +512,7 @@
       "company": "BAT",
       "brand": "Camel",
       "name": "Box 20",
-      "price": 6200,
+      "price": 6500,
       "imageUrl": null,
       "isActive": true
     },
@@ -521,7 +521,7 @@
       "company": "BAT",
       "brand": "Camel",
       "name": "Ks 20",
-      "price": 5800,
+      "price": 6100,
       "imageUrl": null,
       "isActive": true
     },
@@ -530,7 +530,7 @@
       "company": "BAT",
       "brand": "Camel",
       "name": "Box 12",
-      "price": 3700,
+      "price": 3880,
       "imageUrl": null,
       "isActive": true
     },
@@ -539,7 +539,7 @@
       "company": "BAT",
       "brand": "Camel",
       "name": "Blue Box 20",
-      "price": 6200,
+      "price": 6500,
       "imageUrl": null,
       "isActive": true
     },
@@ -548,7 +548,7 @@
       "company": "BAT",
       "brand": "Camel",
       "name": "Circle Box 20",
-      "price": 6000,
+      "price": 6300,
       "imageUrl": null,
       "isActive": true
     }
